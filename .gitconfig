@@ -1,0 +1,6 @@
+[user]
+	name = Lamar Carvalho
+	email = lamar24-wq@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
